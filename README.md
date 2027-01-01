@@ -47,14 +47,14 @@
 
 ## GIF 動態試作
 
-GIF 與同名 PNG 並存，不覆蓋靜態版本。放大／縮小以四個關鍵姿態示範動作，透明外背景、白色手部內底；手腕位置對齊。放大／縮小結束停留 1 秒，短暫留白後重新播放，避免反向回程混淆指令。外國截圖每圈只收合一次，在食指與拇指各折一個指節、指尖保持分開的姿態停留 1 秒後直接重置至起始姿態；不播放展開的回程。
+GIF 與同名 PNG 並存，不覆蓋靜態版本。放大／縮小以四個關鍵姿態示範動作，透明外背景、白色手部內底；手腕位置對齊。放大／縮小結束停留 1 秒後直接重置至起始姿態（不插入空白影格，避免閃爍），不播放反向回程。本國截圖以靜態圖的起始與完成兩姿態對齊手腕製作，起始停留 900 毫秒、完成停留 1 秒。外國截圖每圈只收合一次，在食指與拇指各折一個指節、指尖保持分開的姿態停留 1 秒後直接重置至起始姿態；不播放展開的回程。
 
 | 指令 | 本國 | 外國 |
 | --- | --- | --- |
 | 放大 | <img src="domestic/realistic/05-zoom-in-domestic-realistic.gif" width="180" alt="本國放大 GIF"> | <img src="international/realistic/05-zoom-in-international-realistic.gif" width="180" alt="外國放大 GIF"> |
 | 縮小 | <img src="domestic/realistic/06-zoom-out-domestic-realistic.gif" width="180" alt="本國縮小 GIF"> | <img src="international/realistic/06-zoom-out-international-realistic.gif" width="180" alt="外國縮小 GIF"> |
 | 重播 | <img src="domestic/realistic/08-reload-domestic-realistic.gif" width="220" alt="本國重播 GIF"> | <img src="international/realistic/08-reload-international-realistic.gif" width="220" alt="外國重播 GIF"> |
-| 截圖 | — | <img src="international/realistic/09-capture-international-realistic.gif" width="180" alt="外國截圖 GIF"> |
+| 截圖 | <img src="domestic/realistic/09-capture-domestic-realistic.gif" width="180" alt="本國截圖 GIF"> | <img src="international/realistic/09-capture-international-realistic.gif" width="180" alt="外國截圖 GIF"> |
 
 姿態影格以 OpenAI imagegen 製作，使用既有 PNG 作為右手結構及線稿風格參考，再將影格對齊並編碼為 GIF。
 
